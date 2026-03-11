@@ -1,0 +1,6 @@
+🎀if we want to do the task repeatedlly
+  then we use loop or recursion
+🎀recursion will divide the problem into subproblem 
+🎀it will repeat itself untill the base condition will occure
+🎀base contion is a stoping point
+retrun is used in recursion kyuki  jab bhi  previeous answer  calculation ka  wait karti hai   

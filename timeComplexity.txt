@@ -1,0 +1,47 @@
+🎈🎈🎈🎈Types of Time Complexity:
+
+1. Constant Time – O(1)
+in this , the process is completed in one step or operation .
+ if n is constant then it is a constant time Complexity
+
+2. Logarithmic Time – O(log n)
+    The algorithm's time increases logarithmically as input size increases.
+for Example binary searching
+
+3. Linear Time – O(n)
+     the process is completed in n step or operation .  
+ if n is  not constant then it is a Linear time Complexity
+Example: Linear searching
+
+4. Linearithmic Time – O(n log n)
+    The algorithm's time increases in proportion to n log n.
+
+5. Quadratic Time – O(n^2)
+    The algorithm's time increases proportionally to the square of input size.
+    Example: nested looping 
+
+for (let i = 1; i <=n; i++) {
+    console.log("Execution",i);
+    
+    for (let j = 1; j <=n*n; j++) {
+        console.log("*");
+    }
+    
+}
+6. Cubic Time – O(n^3)
+    The algorithm's time increases proportionally to the cube of input size.
+    Example: nested looping 
+
+    for (let i = 1; i <= 3; i++) {           // Outer loop
+  for (let j = 1; j <= 3; j++) {         // Middle loop
+    for (let k = 1; k <= 3; k++) {       // Inner loop
+      console.log(`i: ${i}, j: ${j}, k: ${k}`);
+    }
+  }
+}
+
+7. Exponential Time – O(2^n)
+    The algorithm's time doubles with each additional input element.
+
+8. Factorial Time – O(n!)
+    The algorithm's time increases factorially with input size.

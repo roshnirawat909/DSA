@@ -1,0 +1,43 @@
+abs  
+it is use to remove the - ve sign from the number 
+
+
+/**
+ * @param {number} dividend
+ * @param {number} divisor
+ * @return {number}
+ */
+var divide = function(dividend, divisor) {
+
+  let ans = 0;
+  let sign = true ;
+
+if (dividend >= 0 && divisor < 0) return false;
+if (dividend < 0 && divisor > 0) return false;
+
+  let n =Math.abs(dividend);
+  let m =Math.abs(divisor);
+
+  while( n >= m){
+  
+   let count = 0 ;
+
+   while(n>( m *( 2** count))){
+
+          ans  += ( 2** count);
+
+           count ++;
+
+           n = n- ( m *( 2** count));
+           
+   }
+
+  }
+  if(ans >= (2** 31) && sign === true )return INT_MAX;
+   if(ans < (2** 31) && sign ===false  )return INT_MIN;
+
+   return ans ? sign : (-1* ans);
+
+
+
+};
